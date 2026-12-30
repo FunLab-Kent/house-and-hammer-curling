@@ -1,5 +1,11 @@
 # House & Hammer — Curling
 
+[![make.fun · best-curling-game-20261228-2125](https://make.fun/badge/best-curling-game-20261228-2125.svg)](https://make.fun/bounty/best-curling-game-20261228-2125?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
+[![rank](https://make.fun/badge/best-curling-game-20261228-2125/FunLab-Kent/house-and-hammer-curling/rank.svg)](https://make.fun/bounty/best-curling-game-20261228-2125/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
+[![reward](https://make.fun/badge/best-curling-game-20261228-2125/FunLab-Kent/house-and-hammer-curling/reward.svg)](https://make.fun/bounty/best-curling-game-20261228-2125?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
+
+Built for the [make.fun "Make the best curling game" bounty](https://make.fun/bounty/best-curling-game-20261228-2125).
+
 A complete curling duel in the browser: you (Amber) against an AI skip
 (Crimson) that searches real simulated shots — draws, guards, take-outs,
 freezes, peels and raises — instead of rolling dice.
@@ -8,13 +14,8 @@ freezes, peels and raises — instead of rolling dice.
 
 ## Play
 
-```sh
-node serve.ts
-# open http://localhost:8080
-```
-
-No build step, no libraries, no network requests: `game/index.html` and its
-ES modules are the whole game.
+Open `game/index.html` in a desktop browser. No build step, no libraries,
+no network requests: `game/index.html` and its ES modules are the whole game.
 
 - **Aim** with the mouse; amber dots simulate the stone's curl and first contact.
 - **Throw**: hold mouse (or Space) to charge power, release to deliver.
